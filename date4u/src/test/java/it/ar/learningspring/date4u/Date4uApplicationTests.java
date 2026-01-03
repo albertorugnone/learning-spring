@@ -1,0 +1,13 @@
+package it.ar.learningspring.date4u;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Date4uApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
